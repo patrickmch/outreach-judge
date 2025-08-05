@@ -1,0 +1,20 @@
+{
+  "criteria": [
+    {
+      "name": "Relevance to Tech",
+      "description": "Does the prospect work in the technology sector or a related field?"
+    },
+    {
+      "name": "Decision Maker Status",
+      "description": "Is the prospect in a leadership role (e.g., CEO, CTO, VP, Founder)?"
+    },
+    {
+      "name": "Activity Level",
+      "description": "Does the prospect post regularly on LinkedIn (at least once a week)?"
+    },
+    {
+      "name": "Content Quality",
+      "description": "Are their posts insightful, original, and engaging, or just generic shares?"
+    }
+  ]
+}
