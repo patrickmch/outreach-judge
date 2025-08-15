@@ -1,0 +1,15 @@
+{
+  "name": "Jane Doe",
+  "title": "CTO at TechStart",
+  "summary": "Experienced technology leader building scalable systems.",
+  "posts": [
+    {
+      "date": "2023-10-27",
+      "content": "Just launched our new AI-powered analytics engine! #tech #ai"
+    },
+    {
+      "date": "2023-10-20",
+      "content": "Great discussion on the future of cloud computing at the summit."
+    }
+  ]
+}
