@@ -21,12 +21,18 @@ def main():
     print("Analyzing prospect...")
     result = analyze_prospect(profile, criteria)
     
-    if result:
-        print("\nAnalysis Result:")
-        # The router returns a JSON object, but the 'response' field inside might be a string (the LLM output)
-        # depending on how llm_router is structured. 
-        # Based on investigation, QueryResponse has 'response' field.
-        print(result.get('response', result))
+    if result and "decision" in result:
+        print("\n=== Analysis Result ===")
+        print(f"Decision: {result['decision']}")
+        print(f"Average Score: {result['average_score']} / 10")
+        print(f"Judges Consulted: {result['judge_count']}")
+        print("\n--- Individual Assessments ---")
+        for i, assessment in enumerate(result['individual_assessments']):
+            print(f"\nJudge {i+1} Score: {assessment.get('final_score', 'N/A')}")
+            print(f"Reasoning: {assessment.get('reasoning', 'N/A')}")
+    elif result:
+        print("\nAnalysis Result (Raw):")
+        print(result)
     else:
         print("Analysis failed.")
 
